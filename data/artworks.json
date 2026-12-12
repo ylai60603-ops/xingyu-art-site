@@ -1,33 +1,6 @@
 {
   "items": [
     {
-      "isHidden": false,
-      "span": "1",
-      "autoScroll": false,
-      "title": "Wake | 岚起",
-      "meta": "2026,10x8in,Acrylic on canvas",
-      "description": "As a tree grows outward, the resistance it encounters becomes part of its grain. Each curve and knot holds a trace of the effort it took to grow. I often wonder what those quiet years would sound like from inside the tree.\n\nMist begins to move before I can feel the wind on my skin. I imagine the first stirrings of life are just as subtle. The body remains still while awareness begins to reach outward. Even the slightest impulse to stretch brings with it a faint pull in the opposite direction.\n\n树木向外生长，也将生长中遇到的阻力逐渐纳入自身。那些弯曲、盘结的纹理，留存着生命曾经怎样用力的痕迹。我常想，如果从一棵树的身体里去听，那些近乎无声的年月，会有多大的动静？\n\n山岚初起，皮肤上还觉不出风。生命最初的苏醒，或许也这样难以察觉。身体仍然沉静，感知却已悄然向外延伸。极轻的牵动之中，既有舒展的欲望，也有尚未松开的牵系。",
-      "image": "images/wake-10x8in-acrylic-on-canvas-2026.jpg"
-    },
-    {
-      "isHidden": false,
-      "span": "1",
-      "autoScroll": false,
-      "title": "Gnarl | 虬搏",
-      "meta": "2026,16x12in,Acrylic on canvas",
-      "description": "I am drawn to the grain around a knot in wood. Each curve traces a path the tree once took as it grew. Layer by layer, these paths crowd so close together that they seem to bind one another. I feel this same tension in the brief pause after taking a full breath. My breath stops, but my chest still presses outward.\n\n我常被树木盘结处的纹理吸引。每一道弯曲，都曾是生命得以继续伸展的去路，层层相叠，却形成了最紧密的部分。这种向外生长与向内收紧同时发生的感觉，让我想起吸足一口气后的短暂停顿。呼吸停了，胸口却还在向外撑。",
-      "image": "images/gnarl-16x12in-acrylic-on-canvas-2026.jpg"
-    },
-    {
-      "isHidden": false,
-      "span": "2",
-      "autoScroll": false,
-      "title": "Squall | 莽啸",
-      "meta": "2026,39.5x31.5in,Acrylic on canvas",
-      "description": "When the wind sweeps through a forest, I can hardly tell whether I am hearing the wind or the trees. Deep within the wood, the knots remain tight, yet even the outermost branches tremble. It takes a tree years to reach that far. In a single gust, I hear all those years at once.\n\n风过林莽，我常分不清，究竟是风在响，还是树在响。那些深处的盘结依然存在，最远的枝梢却已随之震动。一棵树用了许多年才长成的枝叶，在一瞬间全响了起来。",
-      "image": "images/squall-39.5x31.5in-acrylic-on-canvas-2026.jpg"
-    },
-    {
       "image": "images/Chicago Skyline A Fluid Transcription,7x 79 in,Ink and watercolor on rice paper,2025.jpg",
       "title": "Chicago Skyline: A Fluid Transcription | 芝加哥：流墨长卷",
       "meta": "Year: 2025  Medium: Ink and watercolor on rice paper (Scroll)  Size: 7 x 79 in",
@@ -43,6 +16,33 @@
       "span": "3",
       "autoScroll": true,
       "isPublished": true
+    },
+    {
+      "isHidden": false,
+      "span": "1",
+      "autoScroll": false,
+      "title": "Wood: Squall | 木：莽啸",
+      "meta": "2026,39.5x31.5in,Acrylic on canvas",
+      "description": "When the wind sweeps through a forest, I can hardly tell whether I am hearing the wind or the trees. Deep within the wood, the knots remain tight, yet even the outermost branches tremble. It takes a tree years to reach that far. In a single gust, I hear all those years at once.\n\n风过林莽，我常分不清，究竟是风在响，还是树在响。那些深处的盘结依然存在，最远的枝梢却已随之震动。一棵树用了许多年才长成的枝叶，在一瞬间全响了起来。",
+      "image": "images/squall-39.5x31.5in-acrylic-on-canvas-2026.jpg"
+    },
+    {
+      "isHidden": false,
+      "span": "1",
+      "autoScroll": false,
+      "title": "Wood: Gnarl | 木：虬搏",
+      "meta": "2026,16x12in,Acrylic on canvas",
+      "description": "I am drawn to the grain around a knot in wood. Each curve traces a path the tree once took as it grew. Layer by layer, these paths crowd so close together that they seem to bind one another. I feel this same tension in the brief pause after taking a full breath. My breath stops, but my chest still presses outward.\n\n我常被树木盘结处的纹理吸引。每一道弯曲，都曾是生命得以继续伸展的去路，层层相叠，却形成了最紧密的部分。这种向外生长与向内收紧同时发生的感觉，让我想起吸足一口气后的短暂停顿。呼吸停了，胸口却还在向外撑。",
+      "image": "images/gnarl-16x12in-acrylic-on-canvas-2026.jpg"
+    },
+    {
+      "isHidden": false,
+      "span": "1",
+      "autoScroll": false,
+      "title": "Wood: Wake | 木：岚起",
+      "meta": "2026,10x8in,Acrylic on canvas",
+      "description": "As a tree grows outward, the resistance it encounters becomes part of its grain. Each curve and knot holds a trace of the effort it took to grow. I often wonder what those quiet years would sound like from inside the tree.\n\nMist begins to move before I can feel the wind on my skin. I imagine the first stirrings of life are just as subtle. The body remains still while awareness begins to reach outward. Even the slightest impulse to stretch brings with it a faint pull in the opposite direction.\n\n树木向外生长，也将生长中遇到的阻力逐渐纳入自身。那些弯曲、盘结的纹理，留存着生命曾经怎样用力的痕迹。我常想，如果从一棵树的身体里去听，那些近乎无声的年月，会有多大的动静？\n\n山岚初起，皮肤上还觉不出风。生命最初的苏醒，或许也这样难以察觉。身体仍然沉静，感知却已悄然向外延伸。极轻的牵动之中，既有舒展的欲望，也有尚未松开的牵系。",
+      "image": "images/wake-10x8in-acrylic-on-canvas-2026.jpg"
     },
     {
       "isHidden": false,
